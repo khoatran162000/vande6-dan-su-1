@@ -1,0 +1,422 @@
+[
+  {
+    "ID": 1,
+    "CauHoi": "Một lợi ích có giá trị tinh thần nhưng hoàn toàn không thể chiếm hữu, không thể định giá bằng tiền và không tồn tại dưới dạng quyền tài sản thì chưa đủ căn cứ để được coi là tài sản theo Điều 105 Bộ luật Dân sự 2015.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 105 Bộ luật Dân sự 2015 xác định tài sản gồm vật, tiền, giấy tờ có giá và quyền tài sản. Tài liệu còn khái quát các dấu hiệu như có thể đem lại lợi ích cho con người, có khả năng trị giá bằng tiền và có thể trở thành đối tượng của quyền tài sản. Vì vậy, một giá trị tinh thần thuần túy như danh dự hoặc tình cảm không tự nó là tài sản. Chỉ những quyền tài sản phát sinh từ một đối tượng tinh thần, chẳng hạn quyền tài sản trong lĩnh vực sở hữu trí tuệ, mới có thể được xếp vào tài sản."
+  },
+  {
+    "ID": 2,
+    "CauHoi": "Khái niệm tài sản trong Bộ luật Dân sự 2015 chỉ bao gồm những đối tượng có hình thái vật chất và có thể cầm, nắm trực tiếp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 1 Điều 105 Bộ luật Dân sự 2015 không giới hạn tài sản ở vật hữu hình mà còn bao gồm tiền, giấy tờ có giá và quyền tài sản. Quyền tài sản là tài sản vô hình, không thể cầm nắm như một đồ vật nhưng vẫn có thể trị giá bằng tiền và được pháp luật bảo vệ. Do đó, dấu hiệu hữu hình không phải điều kiện bắt buộc đối với mọi tài sản. Việc đánh giá phải căn cứ vào loại đối tượng mà pháp luật ghi nhận chứ không chỉ dựa vào khả năng cảm nhận bằng giác quan."
+  },
+  {
+    "ID": 3,
+    "CauHoi": "Một quyền yêu cầu thanh toán có thể là tài sản nếu quyền đó trị giá được bằng tiền và thuộc phạm vi quyền tài sản mà pháp luật công nhận.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 115 Bộ luật Dân sự 2015 xác định quyền tài sản là quyền trị giá được bằng tiền, bao gồm quyền tài sản đối với đối tượng sở hữu trí tuệ, quyền sử dụng đất và các quyền tài sản khác. Quyền yêu cầu thanh toán một khoản nợ có giá trị kinh tế và có thể được thực hiện, chuyển giao trong những điều kiện luật định nên có thể thuộc nhóm quyền tài sản. Cần phân biệt quyền tài sản này với văn bản hoặc chứng từ ghi nhận quyền; bản thân quyền và giấy tờ ghi nhận quyền không phải lúc nào cũng là một đối tượng."
+  },
+  {
+    "ID": 4,
+    "CauHoi": "Văn bản ghi nhận một quyền về tài sản đương nhiên là giấy tờ có giá chỉ vì nó liên quan đến một tài sản có giá trị lớn.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Giấy tờ có giá không được xác định chỉ dựa vào việc văn bản có liên quan đến một tài sản giá trị cao. Tài liệu phân biệt giấy tờ có giá với giấy tờ chứng quyền như giấy chứng nhận quyền sử dụng đất hoặc sổ tiết kiệm. Một văn bản có thể chỉ là căn cứ chứng minh, ghi nhận thông tin về quyền mà không trực tiếp mang bản chất giấy tờ có giá. Vì vậy, phải xem nội dung pháp lý, quyền tài sản được xác nhận và cơ chế lưu thông của giấy tờ, không thể chỉ căn cứ vào giá trị tài sản được nhắc đến."
+  },
+  {
+    "ID": 5,
+    "CauHoi": "Một tờ tiền còn giá trị lưu hành có thể được xác định là tiền theo Điều 105, trong khi một đồng tiền cổ đã hết giá trị lưu hành có thể được xem xét như một vật sưu tầm.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tài liệu xác định tiền là tài sản đặc biệt do Nhà nước ban hành, có giá trị được thể hiện bằng mệnh giá và còn giá trị lưu hành tại thời điểm hiện tại. Khi một đồng tiền đã hết giá trị lưu hành, nó không còn thực hiện chức năng pháp lý của tiền nhưng vẫn có thể tồn tại dưới dạng vật có giá trị sưu tầm, lịch sử hoặc nghệ thuật. Do đó, cùng một hình thái vật chất nhưng chế độ pháp lý có thể thay đổi tùy việc còn hay không còn giá trị lưu hành."
+  },
+  {
+    "ID": 6,
+    "CauHoi": "Do tiền cũng tồn tại dưới dạng vật chất nên trong mọi trường hợp tiền phải được phân loại như một vật theo Điều 105 Bộ luật Dân sự 2015.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 105 liệt kê vật và tiền thành hai loại tài sản riêng. Tiền có những đặc điểm đặc thù về chủ thể phát hành, mệnh giá, chức năng thanh toán, tích lũy và định giá. Việc một tờ tiền có hình thái vật chất không làm mất bản chất pháp lý riêng của tiền khi nó còn giá trị lưu hành. Chỉ khi không còn chức năng tiền tệ, một đồng tiền cổ hoặc tiền hết lưu hành mới có thể được xem xét như một vật có giá trị sưu tầm."
+  },
+  {
+    "ID": 7,
+    "CauHoi": "Tiền có thể trực tiếp là đối tượng của hợp đồng vay hoặc tặng cho chứ không chỉ đóng vai trò phương tiện định giá tài sản khác.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tiền là một loại tài sản theo Điều 105 Bộ luật Dân sự 2015 và có thể trở thành đối tượng trực tiếp của giao dịch. Trong hợp đồng vay tiền, bên vay nhận một khoản tiền và có nghĩa vụ hoàn trả theo thỏa thuận, pháp luật. Trong hợp đồng tặng cho tiền, quyền sở hữu khoản tiền được chuyển cho bên nhận mà không yêu cầu đền bù. Vì vậy, chức năng thanh toán và định giá không loại trừ khả năng tiền chính là tài sản được chuyển giao trong giao dịch."
+  },
+  {
+    "ID": 8,
+    "CauHoi": "Việc chuyển giao một vật cho người khác luôn đồng nghĩa với việc quyền sở hữu đối với vật đó đã được chuyển giao.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Chuyển giao vật có thể chỉ là chuyển giao quyền chiếm hữu hoặc quyền sử dụng, chẳng hạn trong hợp đồng thuê, mượn hoặc gửi giữ. Người nhận vật không đương nhiên trở thành chủ sở hữu nếu căn cứ giao dịch không nhằm chuyển quyền sở hữu. Tài liệu sử dụng điểm này để phân biệt vật với tiền trong một số trường hợp. Muốn xác định quyền sở hữu đã chuyển hay chưa phải căn cứ vào loại hợp đồng, thỏa thuận, thời điểm chuyển quyền và quy định pháp luật có liên quan."
+  },
+  {
+    "ID": 9,
+    "CauHoi": "Hài cốt của người đã chết không được xác định là tài sản chỉ vì có thể được di chuyển và có người đang quản lý.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tài liệu phân tích vụ việc tranh chấp mồ mả và khẳng định hài cốt không phải tài sản theo Điều 105 Bộ luật Dân sự 2015. Hài cốt gắn với các giá trị nhân thân, tín ngưỡng, đạo đức và truyền thống, không được xem là vật để chiếm hữu, định đoạt như tài sản thông thường. Khả năng di chuyển về mặt vật lý hoặc việc một gia đình đang chăm sóc, quản lý không đủ làm phát sinh quyền sở hữu tài sản đối với hài cốt."
+  },
+  {
+    "ID": 10,
+    "CauHoi": "Một bài hát và quyền tài sản của tác giả đối với bài hát là cùng một loại tài sản, không cần phân biệt.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tài liệu phân biệt tác phẩm với các quyền tài sản phát sinh từ tác phẩm. Bài hát là đối tượng được pháp luật sở hữu trí tuệ bảo hộ; còn những quyền có thể trị giá bằng tiền như quyền khai thác, sử dụng hoặc nhận thù lao mới thuộc phạm vi quyền tài sản theo Điều 115 Bộ luật Dân sự 2015. Vì vậy, không nên đồng nhất đối tượng sáng tạo với quyền tài sản của tác giả hoặc chủ sở hữu quyền tác giả đối với đối tượng đó."
+  },
+  {
+    "ID": 11,
+    "CauHoi": "Quyền sử dụng đất được Bộ luật Dân sự 2015 ghi nhận là một quyền tài sản.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 115 Bộ luật Dân sự 2015 nêu rõ quyền tài sản bao gồm quyền sử dụng đất. Quyền này có thể trị giá bằng tiền và trong phạm vi pháp luật cho phép có thể được chuyển đổi, chuyển nhượng, cho thuê, thế chấp hoặc để thừa kế. Cần phân biệt quyền sử dụng đất là tài sản vô hình với giấy chứng nhận quyền sử dụng đất là văn bản ghi nhận thông tin về quyền. Hai đối tượng có liên quan nhưng không đồng nhất về bản chất pháp lý."
+  },
+  {
+    "ID": 12,
+    "CauHoi": "Giấy chứng nhận quyền sử dụng đất không phải giấy tờ có giá nhưng theo cách phân tích trong tài liệu, bản thân tờ giấy vẫn có thể được coi là một vật hữu hình cần được hoàn trả cho người có quyền.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tài liệu khẳng định giấy chứng nhận quyền sử dụng đất không phải giấy tờ có giá vì nó chủ yếu là văn bản chứng quyền. Tuy nhiên, giấy chứng nhận tồn tại dưới dạng vật chất và có thể trở thành đối tượng của yêu cầu trả lại khi bị người khác chiếm giữ trái pháp luật. Điều này không có nghĩa giá trị của quyền sử dụng đất nằm hoàn toàn trong tờ giấy; quyền sử dụng đất là quyền tài sản riêng, còn giấy chứng nhận là vật ghi nhận thông tin pháp lý về quyền đó."
+  },
+  {
+    "ID": 13,
+    "CauHoi": "Di chúc là giấy tờ có giá vì nội dung của nó có thể định đoạt một khối tài sản rất lớn.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Di chúc là sự thể hiện ý chí của cá nhân nhằm chuyển tài sản của mình cho người khác sau khi chết. Giá trị tài sản được định đoạt không làm văn bản di chúc trở thành giấy tờ có giá. Di chúc không phải công cụ xác nhận một nghĩa vụ trả nợ hoặc quyền tài sản có khả năng lưu thông theo bản chất của giấy tờ có giá. Vì vậy, cần phân biệt văn bản pháp lý định đoạt tài sản với loại tài sản là giấy tờ có giá tại Điều 105."
+  },
+  {
+    "ID": 14,
+    "CauHoi": "Sổ tiết kiệm và khoản tiền gửi được ghi nhận trong sổ tiết kiệm phải được xem là một tài sản duy nhất dưới dạng giấy tờ có giá.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tài liệu cho rằng sổ tiết kiệm không phải giấy tờ có giá mà là chứng từ ghi nhận quyền sở hữu tiền gửi của người gửi tại tổ chức tín dụng. Quyền đối với khoản tiền gửi là quyền tài sản có giá trị kinh tế, trong khi cuốn sổ hoặc chứng từ là vật mang thông tin xác nhận quyền. Vì vậy, không thể đồng nhất vật ghi nhận với quyền tài sản được ghi nhận, cũng không thể mặc nhiên xếp sổ tiết kiệm vào giấy tờ có giá."
+  },
+  {
+    "ID": 15,
+    "CauHoi": "Ngoại tệ còn giá trị lưu hành có thể được xếp vào loại tài sản là tiền, dù việc sử dụng ngoại tệ trong giao dịch có thể chịu những hạn chế pháp lý riêng.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo cách giải thích trong tài liệu, ngoại tệ tương tự nội tệ ở chỗ do cơ quan có thẩm quyền phát hành, có mệnh giá và còn giá trị lưu hành, nên có thể được nhận diện là tiền. Tuy nhiên, việc một đối tượng là tiền không đồng nghĩa mọi cá nhân được tự do sử dụng trong mọi giao dịch. Ngoại tệ có thể thuộc nhóm tài sản hạn chế lưu thông, chịu điều kiện về chủ thể, mục đích hoặc thủ tục theo quy định pháp luật chuyên ngành."
+  },
+  {
+    "ID": 16,
+    "CauHoi": "Đất đai là bất động sản, còn mọi tài sản đặt trên đất đều mặc nhiên là bất động sản.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 107 Bộ luật Dân sự 2015 xác định đất đai là bất động sản; nhà, công trình xây dựng và tài sản khác chỉ thuộc bất động sản khi gắn liền với đất hoặc với nhà, công trình theo điều kiện pháp luật. Một chiếc xe, bàn ghế hoặc chậu cây được đặt trên đất vẫn có thể di chuyển và về nguyên tắc là động sản. Do đó, vị trí đang đặt trên đất không đủ để phân loại; phải xem mức độ gắn kết, tính cố định và quy định pháp luật đối với từng tài sản."
+  },
+  {
+    "ID": 17,
+    "CauHoi": "Một ngôi nhà được xây dựng cố định và gắn liền với đất là bất động sản theo Điều 107 Bộ luật Dân sự 2015.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điểm b khoản 1 Điều 107 Bộ luật Dân sự 2015 liệt kê nhà, công trình xây dựng gắn liền với đất đai là bất động sản. Tính gắn liền thể hiện sự cố định và mối liên hệ với thửa đất, khiến việc di dời có thể làm thay đổi bản chất hoặc công dụng. Việc phân loại là bất động sản có ý nghĩa trong đăng ký, hình thức giao dịch, thời điểm chuyển quyền, thẩm quyền giải quyết tranh chấp và nhiều thủ tục dân sự khác."
+  },
+  {
+    "ID": 18,
+    "CauHoi": "Một căn nhà lắp ghép có thể tháo rời và di chuyển nguyên trạng trong mọi trường hợp đều là bất động sản chỉ vì được gọi là nhà.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tên gọi “nhà” không tự động quyết định chế độ pháp lý. Điều 107 yêu cầu nhà hoặc công trình xây dựng phải gắn liền với đất mới thuộc bất động sản. Nếu một cấu trúc lắp ghép được thiết kế để di chuyển, không gắn cố định và có thể tháo rời nguyên trạng, cần xem xét đặc điểm thực tế và quy định liên quan để phân loại. Tài liệu cũng nhấn mạnh nhà, công trình xây dựng không gắn liền với đất chưa chắc là bất động sản."
+  },
+  {
+    "ID": 19,
+    "CauHoi": "Cây lâu năm trồng cố định trên đất và cây cảnh trồng trong chậu có thể được phân loại khác nhau về động sản, bất động sản.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tài liệu giải thích cây trồng lâu năm gắn với mảnh đất có thể được xem là bất động sản, trong khi cây trồng trong chậu có thể di chuyển và là động sản. Điều này cho thấy việc phân loại không chỉ dựa vào tên gọi hoặc loài cây mà còn dựa vào mối liên hệ vật lý với đất. Một tài sản cùng loại về sinh học có thể chịu chế độ pháp lý khác nhau tùy cách gắn kết và trạng thái tồn tại trong từng hoàn cảnh."
+  },
+  {
+    "ID": 20,
+    "CauHoi": "Một bộ khung cửa được lắp cố định và trở thành bộ phận của căn nhà có thể được xem là tài sản gắn liền với nhà và thuộc bất động sản.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điểm c khoản 1 Điều 107 Bộ luật Dân sự 2015 còn ghi nhận tài sản khác gắn liền với đất đai, nhà hoặc công trình xây dựng là bất động sản. Khung cửa đã lắp cố định, phục vụ trực tiếp kết cấu và công dụng của nhà, không còn tồn tại như một vật di động độc lập trong trạng thái sử dụng bình thường. Khi chưa lắp đặt, bộ khung cửa có thể là động sản; sau khi gắn cố định, chế độ pháp lý có thể thay đổi."
+  },
+  {
+    "ID": 21,
+    "CauHoi": "Động sản được Bộ luật Dân sự 2015 định nghĩa theo phương pháp loại trừ, tức là những tài sản không phải bất động sản.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 2 Điều 107 Bộ luật Dân sự 2015 quy định động sản là những tài sản không phải là bất động sản. Vì vậy, trước hết cần đối chiếu tài sản với các nhóm bất động sản tại khoản 1; nếu không thuộc các nhóm đó hoặc không được pháp luật quy định là bất động sản thì được xếp vào động sản. Cách phân loại này cho phép áp dụng với nhiều loại tài sản mới mà không cần liệt kê riêng từng loại động sản."
+  },
+  {
+    "ID": 22,
+    "CauHoi": "Việc phân biệt động sản và bất động sản không ảnh hưởng đến hình thức hợp đồng, đăng ký tài sản hoặc thẩm quyền của Tòa án.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tài liệu nêu nhiều ý nghĩa của việc phân loại động sản và bất động sản: xác định thủ tục đăng ký, thời điểm chuyển quyền sở hữu, địa điểm thực hiện nghĩa vụ, hình thức hợp đồng, Tòa án có thẩm quyền, thời hạn và thời hiệu. Các giao dịch bất động sản thường chịu yêu cầu chặt chẽ hơn về văn bản, công chứng hoặc đăng ký theo luật có liên quan. Do đó, việc phân loại có hậu quả pháp lý thực tế chứ không chỉ mang ý nghĩa học thuật."
+  },
+  {
+    "ID": 23,
+    "CauHoi": "Mọi bất động sản đều bắt buộc phải đăng ký quyền sở hữu theo đúng một thủ tục giống nhau.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 106 Bộ luật Dân sự 2015 quy định quyền sở hữu, quyền khác đối với tài sản được đăng ký trong trường hợp pháp luật quy định. Việc một tài sản là bất động sản thường có liên quan đến đăng ký, nhưng loại quyền, cơ quan đăng ký, nội dung và thủ tục còn phụ thuộc pháp luật chuyên ngành. Không thể suy ra tất cả bất động sản đều có cùng một thủ tục hoặc đều đăng ký quyền sở hữu theo cách hoàn toàn giống nhau."
+  },
+  {
+    "ID": 24,
+    "CauHoi": "Một động sản vẫn có thể thuộc loại phải đăng ký quyền sở hữu nếu pháp luật có quy định đối với loại tài sản đó.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tài sản phải đăng ký không đồng nhất với bất động sản. Một số động sản có giá trị, đặc tính quản lý đặc biệt hoặc ảnh hưởng đến an toàn giao thông có thể phải đăng ký theo pháp luật chuyên ngành. Điều 106 Bộ luật Dân sự 2015 sử dụng tiêu chí “trong trường hợp pháp luật có quy định” chứ không giới hạn việc đăng ký ở bất động sản. Vì vậy, cần phân biệt tiêu chí tính chất di dời với tiêu chí đăng ký quyền."
+  },
+  {
+    "ID": 25,
+    "CauHoi": "Một tài sản đã tồn tại về vật lý nhưng người giao dịch chỉ xác lập quyền sở hữu đối với nó sau thời điểm ký hợp đồng có thể là tài sản hình thành trong tương lai.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điểm b khoản 2 Điều 108 Bộ luật Dân sự 2015 xác định tài sản hình thành trong tương lai bao gồm tài sản đã hình thành nhưng chủ thể xác lập quyền sở hữu sau thời điểm xác lập giao dịch. Vì vậy, khái niệm này không chỉ nói đến vật chưa tồn tại. Chẳng hạn, chiếc xe đã được sản xuất nhưng người mua chỉ có quyền sở hữu sau khi hoàn tất điều kiện và thủ tục theo giao dịch thì đối với người đó, chiếc xe có thể được xem là tài sản hình thành trong tương lai."
+  },
+  {
+    "ID": 26,
+    "CauHoi": "Tài sản hiện có là tài sản đã hình thành và chủ thể đã xác lập quyền sở hữu trước hoặc tại thời điểm xác lập giao dịch.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 108 Bộ luật Dân sự 2015 định nghĩa tài sản hiện có bằng hai yếu tố kết hợp: tài sản đã hình thành và chủ thể đã xác lập quyền sở hữu trước hoặc tại thời điểm giao dịch. Chỉ việc vật đã tồn tại về vật lý chưa đủ nếu người giao dịch chưa có quyền sở hữu. Cách phân biệt này có ý nghĩa trong giao dịch bảo đảm, mua bán, chuyển nhượng và quản trị rủi ro đối với tài sản chưa thuộc quyền của chủ thể tại thời điểm cam kết."
+  },
+  {
+    "ID": 27,
+    "CauHoi": "Một căn hộ mới hoàn thành phần móng và đang được tiếp tục xây dựng có thể trở thành đối tượng của giao dịch về tài sản hình thành trong tương lai nếu có căn cứ xác định tài sản sẽ được hình thành.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điểm a khoản 2 Điều 108 Bộ luật Dân sự 2015 ghi nhận tài sản chưa hình thành là một dạng tài sản hình thành trong tương lai. Tài liệu minh họa bằng căn hộ đang xây dựng được dùng trong giao dịch bảo đảm. Việc đưa vào giao dịch không có nghĩa mọi dự định mơ hồ đều là tài sản; phải có căn cứ pháp lý và thực tế đủ để xác định đối tượng, dự án, đặc điểm và khả năng hình thành tài sản trong tương lai."
+  },
+  {
+    "ID": 28,
+    "CauHoi": "Tài sản hình thành trong tương lai không thể được sử dụng làm đối tượng của bất kỳ giao dịch dân sự nào vì tại thời điểm giao dịch chủ thể chưa sở hữu tài sản.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 105 và Điều 108 Bộ luật Dân sự 2015 thừa nhận cả động sản, bất động sản có thể là tài sản hiện có hoặc hình thành trong tương lai. Việc pháp luật ghi nhận nhóm này nhằm mở rộng phạm vi tài sản có thể đưa vào giao dịch và tạo điều kiện tiếp cận vốn. Tuy nhiên, hiệu lực, thời điểm chuyển quyền và điều kiện giao dịch phải tuân thủ quy định tương ứng; việc được phép giao dịch không đồng nghĩa bên chuyển giao đã có ngay mọi quyền đối với tài sản."
+  },
+  {
+    "ID": 29,
+    "CauHoi": "Một tài sản chưa hình thành nhưng chỉ tồn tại trong ý tưởng chung chung, không xác định được đặc điểm hoặc căn cứ hình thành, đương nhiên là tài sản hình thành trong tương lai.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tài sản hình thành trong tương lai phải có khả năng xác định và có căn cứ cho thấy tài sản sẽ hình thành hoặc quyền sở hữu sẽ được xác lập sau thời điểm giao dịch. Một ý tưởng hoàn toàn mơ hồ, chưa có dự án, đặc điểm, chủng loại hay căn cứ pháp lý thì chưa đủ để trở thành đối tượng xác định của giao dịch. Tài liệu nhấn mạnh yếu tố chắc chắn tương đối về sự hình thành, chẳng hạn tiến độ xây dựng và hồ sơ pháp lý của dự án."
+  },
+  {
+    "ID": 30,
+    "CauHoi": "Cả động sản và bất động sản đều có thể tồn tại dưới dạng tài sản hiện có hoặc tài sản hình thành trong tương lai.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 2 Điều 105 Bộ luật Dân sự 2015 quy định tài sản bao gồm bất động sản và động sản, đồng thời bất động sản và động sản có thể là tài sản hiện có hoặc tài sản hình thành trong tương lai. Vì vậy, hai cách phân loại này được đặt trên các tiêu chí khác nhau và có thể kết hợp. Một căn hộ đang xây là bất động sản hình thành trong tương lai; một chiếc xe sẽ được sản xuất có thể là động sản hình thành trong tương lai."
+  },
+  {
+    "ID": 31,
+    "CauHoi": "Tài sản được sản xuất xong trước ngày ký hợp đồng luôn là tài sản hiện có của mọi chủ thể tham gia hợp đồng.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 108 không chỉ xem xét trạng thái vật lý mà còn xem thời điểm chủ thể xác lập quyền sở hữu. Tài sản đã được sản xuất nhưng đang thuộc sở hữu của người khác, hoặc người mua chỉ xác lập quyền sau ngày ký hợp đồng, vẫn có thể là tài sản hình thành trong tương lai đối với chủ thể giao dịch. Vì vậy, không thể kết luận chỉ từ ngày sản xuất. Phải xác định ai có quyền sở hữu và quyền đó phát sinh trước, tại hay sau thời điểm giao dịch."
+  },
+  {
+    "ID": 32,
+    "CauHoi": "Phân loại tài sản hiện có và tài sản hình thành trong tương lai có ý nghĩa trong việc xây dựng cơ chế quản trị rủi ro và xác định khả năng đưa tài sản vào giao dịch.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tài liệu nêu việc thừa nhận tài sản hình thành trong tương lai giúp mở rộng đối tượng giao dịch, hỗ trợ chủ thể tiếp cận vốn và đồng thời đòi hỏi cơ chế quản trị rủi ro riêng. Rủi ro có thể nằm ở việc tài sản không hình thành, hình thành không đúng đặc điểm hoặc quyền sở hữu không được xác lập như dự kiến. Vì vậy, hợp đồng cần mô tả rõ đối tượng, điều kiện hình thành, thời điểm chuyển quyền và phương thức xử lý khi dự kiến không gerçekleş."
+  },
+  {
+    "ID": 33,
+    "CauHoi": "Hoa lợi là sản vật tự nhiên mà tài sản mang lại, còn lợi tức là khoản lợi thu được từ việc khai thác tài sản.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 109 Bộ luật Dân sự 2015 phân biệt rõ hoa lợi và lợi tức. Hoa lợi là sản vật tự nhiên phát sinh từ tài sản gốc, chẳng hạn con vật sinh con hoặc cây cho quả sau khi hình thành thành tài sản độc lập. Lợi tức là khoản lợi có được thông qua hoạt động khai thác tài sản, ví dụ tiền thuê nhà hoặc tiền thuê máy móc. Sự phân biệt ảnh hưởng đến quyền hưởng, nghĩa vụ hoàn trả và xử lý tài sản trong nhiều quan hệ dân sự."
+  },
+  {
+    "ID": 34,
+    "CauHoi": "Tiền thuê thu được từ việc cho người khác sử dụng căn nhà là lợi tức phát sinh từ việc khai thác căn nhà.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Căn nhà là tài sản gốc được chủ thể khai thác bằng cách cho thuê. Khoản tiền mà bên thuê thanh toán là lợi ích kinh tế phát sinh từ hoạt động khai thác công dụng và giá trị của tài sản, nên là lợi tức theo khoản 2 Điều 109 Bộ luật Dân sự 2015. Khoản tiền này khác với giá bán căn nhà, bởi bán nhà là hành vi định đoạt tài sản gốc chứ không phải tiếp tục khai thác tài sản để thu lợi."
+  },
+  {
+    "ID": 35,
+    "CauHoi": "Khoản chênh lệch giá mà chủ sở hữu thu được khi bán tài sản cao hơn giá mua ban đầu luôn là lợi tức của tài sản đó.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Lợi tức theo Điều 109 là khoản lợi thu được từ việc khai thác tài sản. Bán tài sản là hành vi định đoạt và làm chuyển quyền đối với tài sản gốc, không phải hành vi khai thác để tiếp tục sử dụng tài sản. Vì vậy, phần chênh lệch tăng giá khi bán không đương nhiên được gọi là lợi tức theo cách phân loại này. Tiền thuê hoặc khoản thu từ việc cho phép người khác sử dụng tài sản mới là ví dụ điển hình về lợi tức."
+  },
+  {
+    "ID": 36,
+    "CauHoi": "Quả còn gắn trên cây trong trạng thái chưa tách rời có thể chưa được xem là một hoa lợi độc lập của cây.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tài liệu giải thích quả đang mọc và còn gắn với cây vẫn là bộ phận của cây, chưa hình thành thành một tài sản độc lập để được xác định riêng là hoa lợi. Khi quả được thu hoạch hoặc tách rời một cách tự nhiên, nó mới có thể trở thành sản vật tự nhiên độc lập do tài sản gốc mang lại. Việc xác định thời điểm tách rời có ý nghĩa trong quyền sở hữu, phân chia và nghĩa vụ hoàn trả hoa lợi."
+  },
+  {
+    "ID": 37,
+    "CauHoi": "Một con nghé do con trâu sinh ra có thể là hoa lợi, còn tiền thu được từ việc cho thuê con trâu có thể là lợi tức của cùng một tài sản gốc.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Một tài sản gốc có thể đồng thời tạo ra hoa lợi và lợi tức theo các phương thức khác nhau. Con nghé là sản vật tự nhiên do con trâu sinh ra nên là hoa lợi. Khoản tiền thuê phát sinh từ việc chủ sở hữu khai thác giá trị sử dụng của con trâu thông qua hợp đồng cho thuê nên là lợi tức. Vì vậy, không có quy tắc rằng một tài sản gốc chỉ được phát sinh một trong hai loại lợi ích."
+  },
+  {
+    "ID": 38,
+    "CauHoi": "Tiền bán hoa lợi sau khi hoa lợi đã được tách khỏi tài sản gốc luôn tiếp tục được phân loại là hoa lợi của tài sản gốc.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hoa lợi là sản vật tự nhiên do tài sản mang lại. Sau khi hoa lợi được bán, số tiền nhận được là tài sản thay thế phát sinh từ hành vi định đoạt hoa lợi, không còn chính là sản vật tự nhiên. Việc xác định quyền đối với số tiền có thể dựa vào quyền sở hữu hoa lợi và giao dịch mua bán, nhưng không nên đồng nhất số tiền với hoa lợi theo định nghĩa Điều 109. Cần phân biệt nguồn gốc kinh tế với phân loại pháp lý trực tiếp của từng tài sản."
+  },
+  {
+    "ID": 39,
+    "CauHoi": "Người khai thác tài sản gốc chỉ được hưởng hoa lợi, lợi tức khi có căn cứ từ thỏa thuận hoặc quy định pháp luật.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Quyền hưởng hoa lợi, lợi tức không phải lúc nào cũng mặc nhiên thuộc người đang thực tế nắm giữ tài sản. Tài liệu cho biết chủ sở hữu hoặc người sử dụng có thể xác lập quyền đối với hoa lợi, lợi tức theo thỏa thuận hoặc theo pháp luật. Trong hợp đồng thuê, các bên có thể quy định ai được hưởng sản vật; trong quan hệ chiếm hữu hoặc hưởng dụng, Bộ luật Dân sự có quy tắc riêng. Vì vậy, phải xác định căn cứ chiếm hữu, sử dụng và nội dung thỏa thuận."
+  },
+  {
+    "ID": 40,
+    "CauHoi": "Việc xác định một khoản thu là lợi tức phụ thuộc vào việc khoản đó phát sinh từ khai thác tài sản gốc chứ không chỉ phụ thuộc vào việc khoản thu được tính bằng tiền.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Lợi tức thường biểu hiện dưới dạng tiền nhưng yếu tố quyết định là nguồn phát sinh từ hoạt động khai thác tài sản. Tiền thuê, phí sử dụng hoặc khoản lợi tương tự có thể là lợi tức. Ngược lại, tiền vay, tiền bồi thường hoặc giá bán tài sản không đương nhiên là lợi tức chỉ vì đều là tiền. Cần phân tích quan hệ giữa khoản thu với tài sản gốc và hành vi làm phát sinh khoản thu theo định nghĩa tại Điều 109."
+  },
+  {
+    "ID": 41,
+    "CauHoi": "Vật chính phải là vật có thể được khai thác công dụng độc lập theo tính năng của nó.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 110 Bộ luật Dân sự 2015 định nghĩa vật chính là vật độc lập, có thể khai thác công dụng theo tính năng. Tính độc lập giúp phân biệt vật chính với vật phụ, vốn phục vụ trực tiếp cho việc khai thác vật chính. Một chiếc ô tô có thể là vật chính, trong khi bộ dụng cụ sửa chữa hoặc chìa khóa dự phòng có thể là vật phụ nếu được thiết kế đi kèm và phục vụ việc sử dụng xe."
+  },
+  {
+    "ID": 42,
+    "CauHoi": "Một bộ phận được gắn cố định và không thể tách khỏi vật mà không làm thay đổi cấu tạo vẫn luôn là vật phụ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Vật phụ theo khoản 2 Điều 110 phải là vật trực tiếp phục vụ việc khai thác công dụng của vật chính, là một bộ phận nhưng có thể tách rời vật chính. Bộ phận cấu thành gắn chặt, không có tính độc lập và không thể tách rời theo trạng thái sử dụng bình thường chưa chắc là vật phụ. Tài liệu minh họa lốp xe đang lắp và vận hành như bộ phận cấu thành của ô tô, khác với lốp dự phòng có thể được xem là vật phụ."
+  },
+  {
+    "ID": 43,
+    "CauHoi": "Khi chuyển giao vật chính, vật phụ về nguyên tắc phải được chuyển giao kèm theo nếu các bên không có thỏa thuận khác.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 3 Điều 110 Bộ luật Dân sự 2015 quy định nghĩa vụ chuyển giao vật chính bao gồm cả vật phụ, trừ trường hợp các bên thỏa thuận khác. Quy tắc nhằm bảo đảm bên nhận có thể khai thác đầy đủ công dụng và giá trị của vật chính. Nếu bên bán xe không giao chìa khóa dự phòng hoặc bộ dụng cụ được xác định là vật phụ trong khi không có thỏa thuận loại trừ, họ có thể bị coi là chưa thực hiện đầy đủ nghĩa vụ giao tài sản."
+  },
+  {
+    "ID": 44,
+    "CauHoi": "Các bên không được thỏa thuận tách vật phụ khỏi vật chính khi chuyển giao vì Điều 110 bắt buộc phải giao kèm trong mọi trường hợp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 3 Điều 110 quy định phải chuyển giao vật phụ cùng vật chính nhưng ghi nhận rõ ngoại lệ “trừ trường hợp có thỏa thuận khác”. Các bên có thể thống nhất bên chuyển giao giữ lại vật phụ, bán riêng hoặc thay thế bằng vật khác nếu thỏa thuận hợp pháp và không vi phạm quy định bắt buộc. Vì vậy, nghĩa vụ giao kèm là quy tắc mặc định, không phải mệnh lệnh tuyệt đối loại trừ quyền tự do thỏa thuận."
+  },
+  {
+    "ID": 45,
+    "CauHoi": "Một vật sau khi phân chia mà mỗi phần vẫn giữ được tính chất và công dụng cơ bản ban đầu là vật chia được.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 111 Bộ luật Dân sự 2015 xác định vật chia được là vật khi bị phân chia vẫn giữ nguyên tính chất và tính năng sử dụng ban đầu. Các khối lượng ngũ cốc, nhiên liệu hoặc nguyên liệu đồng nhất thường có thể phân chia theo đơn vị đo mà mỗi phần vẫn sử dụng theo công dụng cơ bản. Việc phân loại có ý nghĩa khi chia tài sản chung, thực hiện nghĩa vụ theo phần và lựa chọn phương thức xử lý tài sản."
+  },
+  {
+    "ID": 46,
+    "CauHoi": "Vật không chia được tuyệt đối không thể được phân chia quyền lợi giữa nhiều người.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 111 Bộ luật Dân sự 2015 quy định khi cần phân chia vật không chia được thì phải trị giá thành tiền để chia. Vì vậy, vật không thể chia về mặt hiện vật vẫn có thể được xử lý bằng cách giao cho một người và thanh toán phần giá trị cho người khác, hoặc bán tài sản rồi chia tiền. Khái niệm không chia được chỉ nói đến việc phân chia vật làm mất tính chất, công dụng, không phủ nhận khả năng phân chia giá trị kinh tế."
+  },
+  {
+    "ID": 47,
+    "CauHoi": "Một bức tranh nguyên bản có thể là vật không chia được vì việc cắt tranh thành nhiều phần làm mất tính chất và giá trị sử dụng ban đầu.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Bức tranh được sử dụng và định giá như một chỉnh thể. Nếu cắt thành nhiều phần, mỗi phần không còn giữ nguyên công dụng nghệ thuật và giá trị của tác phẩm ban đầu, nên có thể được xác định là vật không chia được theo Điều 111. Khi nhiều người cùng có quyền đối với bức tranh mà cần phân chia, phương án phù hợp thường là định giá, giao cho một người thanh toán phần chênh lệch hoặc bán để chia giá trị."
+  },
+  {
+    "ID": 48,
+    "CauHoi": "Vật tiêu hao là vật chỉ được coi là đã tiêu hao khi biến mất hoàn toàn sau một lần sử dụng.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 1 Điều 112 Bộ luật Dân sự 2015 quy định vật tiêu hao là vật qua một lần sử dụng thì mất đi hoặc không giữ được tính chất, hình dáng và tính năng sử dụng ban đầu. Như vậy, vật không cần biến mất hoàn toàn; chỉ cần sau một lần sử dụng không còn giữ được đặc điểm sử dụng ban đầu. Nhiên liệu, thực phẩm hoặc nguyên liệu được biến đổi trong sản xuất là các ví dụ điển hình về vật tiêu hao."
+  },
+  {
+    "ID": 49,
+    "CauHoi": "Một chiếc máy có thể sử dụng lặp lại nhiều lần mà cơ bản vẫn giữ hình dáng và tính năng là vật không tiêu hao.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 2 Điều 112 định nghĩa vật không tiêu hao là vật đã qua sử dụng nhiều lần mà cơ bản vẫn giữ được tính chất, hình dáng và tính năng sử dụng ban đầu. Máy móc, xe cộ và đồ dùng lâu bền thường thuộc nhóm này, dù chúng có hao mòn dần theo thời gian. Việc hao mòn thông thường không biến vật thành vật tiêu hao nếu sau một lần sử dụng vật vẫn tồn tại và tiếp tục thực hiện công dụng cơ bản."
+  },
+  {
+    "ID": 50,
+    "CauHoi": "Vật tiêu hao có thể là đối tượng của hợp đồng thuê nếu bên thuê cam kết trả lại một vật khác có chất lượng tương đương.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 1 Điều 112 quy định vật tiêu hao không thể là đối tượng của hợp đồng cho thuê hoặc hợp đồng cho mượn. Hai hợp đồng này yêu cầu bên nhận hoàn trả chính tài sản sau thời gian sử dụng, trong khi vật tiêu hao mất đi hoặc biến đổi sau một lần sử dụng. Nếu bên nhận chỉ phải hoàn trả vật cùng loại, cùng số lượng và chất lượng thì quan hệ có thể mang bản chất của hợp đồng vay tài sản, không phải thuê hoặc mượn."
+  },
+  {
+    "ID": 51,
+    "CauHoi": "Xăng là vật tiêu hao, còn chiếc xe sử dụng xăng về nguyên tắc là vật không tiêu hao.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Xăng bị đốt cháy và mất đi sau một lần sử dụng nên đáp ứng khái niệm vật tiêu hao tại Điều 112. Chiếc xe có thể được sử dụng nhiều lần, sau mỗi lần vận hành vẫn cơ bản giữ hình dáng và tính năng, nên là vật không tiêu hao. Không thể vì xe cần nhiên liệu tiêu hao mà xếp toàn bộ chiếc xe vào vật tiêu hao; phải phân loại riêng từng đối tượng theo trạng thái của chính nó sau khi sử dụng."
+  },
+  {
+    "ID": 52,
+    "CauHoi": "Vật cùng loại được nhận diện bằng những đặc điểm chung và có thể xác định theo đơn vị đo lường.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 113 Bộ luật Dân sự 2015 định nghĩa vật cùng loại là những vật có cùng hình dáng, tính chất, tính năng sử dụng và xác định được bằng những đơn vị đo lường. Các vật cùng loại có chất lượng tương đương có thể thay thế cho nhau trong thực hiện nghĩa vụ. Ví dụ, một khối lượng gạo cùng chủng loại, phẩm cấp có thể được giao từ nguồn hàng khác nếu vẫn đáp ứng số lượng và chất lượng đã cam kết."
+  },
+  {
+    "ID": 53,
+    "CauHoi": "Nếu hợp đồng yêu cầu giao vật cùng loại nhưng không quy định chất lượng thì bên có nghĩa vụ được quyền giao loại có chất lượng thấp nhất trên thị trường.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 1 Điều 113 Bộ luật Dân sự 2015 quy định khi vật cùng loại là đối tượng của nghĩa vụ mà các bên không có thỏa thuận về chất lượng thì phải giao vật có chất lượng trung bình. Quy định ngăn bên có nghĩa vụ lợi dụng khoảng trống để giao tài sản kém chất lượng, đồng thời không buộc họ phải giao loại cao cấp nhất. Chất lượng trung bình phải được đánh giá trong cùng chủng loại và hoàn cảnh giao dịch cụ thể."
+  },
+  {
+    "ID": 54,
+    "CauHoi": "Khi vật cùng loại dự kiến dùng để giao bị hư hỏng, nghĩa vụ giao vật luôn chấm dứt vì đối tượng hợp đồng đã không còn.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Đặc điểm của vật cùng loại là các vật có cùng chất lượng có thể thay thế cho nhau. Nếu lô hàng dự kiến giao bị mất hoặc hư hỏng, bên có nghĩa vụ về nguyên tắc vẫn có thể phải tìm nguồn khác cùng loại, đúng số lượng và chất lượng để giao. Tài liệu minh họa bằng gạo cùng loại bị cháy trong kho. Nghĩa vụ chỉ được xem xét miễn trừ hoặc chấm dứt khi đáp ứng căn cứ pháp luật khác, không chỉ vì một lô cụ thể bị mất."
+  },
+  {
+    "ID": 55,
+    "CauHoi": "Vật đặc định phải được phân biệt với vật khác bằng những dấu hiệu riêng, và nghĩa vụ giao vật đặc định về nguyên tắc phải giao đúng vật đó.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 2 Điều 113 Bộ luật Dân sự 2015 xác định vật đặc định là vật phân biệt được bằng ký hiệu, hình dáng, màu sắc, chất liệu, đặc tính hoặc vị trí riêng. Khi đối tượng nghĩa vụ là vật đặc định, bên có nghĩa vụ phải giao đúng vật được xác định, không được tự ý thay bằng vật tương tự. Một chiếc xe có số khung, số máy cụ thể hoặc một tác phẩm nguyên bản là ví dụ về vật đặc định."
+  },
+  {
+    "ID": 56,
+    "CauHoi": "Một vật được sản xuất hàng loạt không bao giờ có thể trở thành vật đặc định.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Vật ban đầu thuộc nhóm cùng loại có thể được cá biệt hóa bằng dấu hiệu riêng, khiến nó trở thành vật đặc định. Tài liệu minh họa chiếc áo sản xuất hàng loạt sau khi có chữ ký riêng của người nổi tiếng. Ngoài ra, việc đánh số, khắc ký hiệu hoặc lựa chọn một vật cụ thể trong lô hàng cũng có thể làm đối tượng được xác định riêng. Vì vậy, cách phân loại có thể thay đổi theo đặc điểm và ý chí xác định vật trong giao dịch."
+  },
+  {
+    "ID": 57,
+    "CauHoi": "Một bức tranh nguyên bản của một họa sĩ xác định có thể được thay thế bằng bản sao có chất lượng tương đương khi thực hiện nghĩa vụ giao vật đặc định.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Bức tranh nguyên bản có những đặc điểm riêng về tác giả, nguồn gốc, chất liệu và giá trị, nên là vật đặc định. Theo khoản 2 Điều 113, nghĩa vụ phải được thực hiện bằng đúng vật đó. Bản sao dù có hình thức gần giống vẫn không có cùng nguồn gốc và giá trị pháp lý, nghệ thuật. Việc thay thế chỉ có thể thực hiện nếu bên có quyền đồng ý xác lập một thỏa thuận mới hoặc có căn cứ pháp luật khác."
+  },
+  {
+    "ID": 58,
+    "CauHoi": "Vật đồng bộ là tập hợp các bộ phận có liên hệ, ăn khớp với nhau thành một chỉnh thể mà thiếu bộ phận có thể làm vật không sử dụng được hoặc giảm giá trị sử dụng.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 114 Bộ luật Dân sự 2015 định nghĩa vật đồng bộ dựa trên mối liên hệ chức năng giữa các phần hoặc bộ phận. Không phải mọi tập hợp nhiều vật đều là vật đồng bộ; các bộ phận phải tạo thành một chỉnh thể và sự thiếu hụt ảnh hưởng đến khả năng hoặc giá trị sử dụng. Một bộ máy gồm các linh kiện thiết kế hoạt động chung có thể là vật đồng bộ, trong khi các vật độc lập đặt cạnh nhau chưa chắc thuộc nhóm này."
+  },
+  {
+    "ID": 59,
+    "CauHoi": "Khi chuyển giao vật đồng bộ, bên có nghĩa vụ về nguyên tắc phải giao đầy đủ các phần hoặc bộ phận hợp thành, trừ khi có thỏa thuận khác.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 2 Điều 114 Bộ luật Dân sự 2015 quy định nghĩa vụ chuyển giao vật đồng bộ bao gồm toàn bộ các phần hoặc bộ phận hợp thành, trừ trường hợp các bên có thỏa thuận khác. Việc thiếu một bộ phận có thể làm vật không sử dụng được hoặc giảm đáng kể giá trị sử dụng. Do đó, giao phần chính nhưng giữ lại một linh kiện cần thiết có thể bị coi là chưa thực hiện đầy đủ nghĩa vụ giao tài sản."
+  },
+  {
+    "ID": 60,
+    "CauHoi": "Vật riêng lẻ và vật đồng bộ được phân biệt chủ yếu dựa vào việc vật có giá trị cao hay thấp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tiêu chí phân biệt là tính chỉnh thể và mối liên hệ giữa các bộ phận, không phải giá trị tiền tệ. Vật đồng bộ gồm các phần ăn khớp, liên hệ để tạo thành một chỉnh thể; thiếu bộ phận làm mất hoặc giảm công dụng. Vật riêng lẻ không có mối liên hệ chức năng như vậy với các vật khác. Một vật đồng bộ có thể giá trị thấp, còn một vật riêng lẻ có thể rất đắt, nên giá trị không phải tiêu chí quyết định."
+  },
+  {
+    "ID": 61,
+    "CauHoi": "Quyền tài sản chỉ bao gồm quyền sở hữu đối với vật hữu hình, không bao gồm quyền đối với đối tượng sở hữu trí tuệ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 115 Bộ luật Dân sự 2015 nêu rõ quyền tài sản bao gồm quyền tài sản đối với đối tượng sở hữu trí tuệ, quyền sử dụng đất và các quyền tài sản khác. Quyền tài sản là loại tài sản vô hình được nhận diện bằng khả năng trị giá bằng tiền. Vì vậy, quyền khai thác thương mại một tác phẩm, sáng chế hoặc nhãn hiệu trong phạm vi pháp luật cho phép có thể là tài sản, dù đối tượng trí tuệ không phải vật hữu hình."
+  },
+  {
+    "ID": 62,
+    "CauHoi": "Mọi quyền của cá nhân đều là quyền tài sản nếu chủ thể cho rằng quyền đó có giá trị rất lớn đối với mình.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 115 yêu cầu quyền tài sản phải trị giá được bằng tiền. Nhiều quyền nhân thân như quyền đối với danh dự, nhân phẩm, họ tên hoặc đời sống riêng tư có giá trị đặc biệt đối với cá nhân nhưng không vì thế trở thành quyền tài sản. Khi quyền nhân thân bị xâm phạm, pháp luật có thể cho phép bồi thường bằng tiền, nhưng khoản bồi thường không biến bản thân quyền nhân thân thành tài sản. Cần phân biệt giá trị tinh thần và khả năng định giá pháp lý."
+  },
+  {
+    "ID": 63,
+    "CauHoi": "Tài sản bị cấm lưu thông vẫn có thể được nhận diện là tài sản, nhưng cá nhân không được tự do đưa tài sản đó vào giao dịch dân sự.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tài liệu giải thích một số đối tượng như ma túy, chất nổ hoặc vũ khí quân sự vẫn có thể mang các dấu hiệu của tài sản nhưng thuộc chế độ cấm lưu thông do ảnh hưởng đến an ninh, lợi ích quốc gia và xã hội. Việc bị cấm giao dịch không tự làm đối tượng mất mọi đặc điểm tài sản. Tuy nhiên, giao dịch dân sự có đối tượng bị cấm sẽ không được pháp luật công nhận và còn có thể bị xử lý theo quy định liên quan."
+  },
+  {
+    "ID": 64,
+    "CauHoi": "Tài sản hạn chế lưu thông là tài sản hoàn toàn không được phép xuất hiện trong bất kỳ giao dịch dân sự nào.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khác với tài sản cấm lưu thông, tài sản hạn chế lưu thông vẫn có thể được giao dịch khi đáp ứng những điều kiện đặc biệt về chủ thể, giấy phép, mục đích, số lượng hoặc trình tự thủ tục. Nhà nước áp dụng cơ chế kiểm soát vì tài sản có ảnh hưởng đến kinh tế, lợi ích công cộng hoặc an toàn xã hội. Do đó, giao dịch không đương nhiên bị cấm trong mọi trường hợp; tính hợp pháp phụ thuộc vào việc các bên có tuân thủ điều kiện quản lý hay không."
+  },
+  {
+    "ID": 65,
+    "CauHoi": "Tài sản không thuộc danh mục cấm lưu thông hoặc hạn chế lưu thông về nguyên tắc được coi là tài sản tự do lưu thông.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo cách phân loại trong tài liệu, tài sản tự do lưu thông là những tài sản không nằm trong diện cấm hoặc hạn chế lưu thông. Chủ thể có thể khai thác, chuyển giao và định đoạt theo nguyên tắc tự do dân sự, nhưng vẫn phải tuân thủ điều cấm, đạo đức xã hội, quyền của người khác và các quy định chung. “Tự do” không có nghĩa chủ sở hữu được thực hiện hành vi gây thiệt hại hoặc vi phạm nghĩa vụ đã cam kết."
+  },
+  {
+    "ID": 66,
+    "CauHoi": "Một giao dịch có đối tượng là tài sản cấm lưu thông có thể được công nhận chỉ vì cả hai bên đều tự nguyện và đã hoàn thành việc giao nhận.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Sự tự nguyện và việc thực hiện thực tế không hợp pháp hóa giao dịch có đối tượng bị pháp luật cấm. Tài liệu xếp giao dịch với tài sản cấm lưu thông vào nhóm không được phép và liên hệ với hậu quả vô hiệu do vi phạm điều cấm của luật. Các bên có thể còn phải chịu hậu quả khác theo quy định chuyên ngành. Vì vậy, tự do cam kết chỉ được bảo vệ khi nội dung và mục đích không vi phạm điều cấm và không trái đạo đức xã hội."
+  },
+  {
+    "ID": 67,
+    "CauHoi": "Chế độ tự do lưu thông cho phép chủ sở hữu hủy hoại tiền đang còn giá trị lưu hành theo ý muốn giống như đối với mọi vật thuộc sở hữu của mình.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tài liệu phân biệt tiền với vật và nêu chủ sở hữu bị hạn chế trong việc hủy hoại tiền. Tiền là tài sản đặc biệt do Nhà nước phát hành, thực hiện chức năng thanh toán và lưu thông chung, nên việc quản lý không hoàn toàn giống vật thông thường. Quyền sở hữu tài sản luôn bị giới hạn bởi pháp luật, lợi ích công cộng và quyền của chủ thể khác. Vì vậy, có quyền sở hữu tờ tiền không đồng nghĩa được tự do thực hiện mọi hành vi hủy hoại."
+  },
+  {
+    "ID": 68,
+    "CauHoi": "Việc một đối tượng không được tự do mua bán trên thị trường đủ để kết luận đối tượng đó không phải tài sản.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khả năng tự do chuyển giao không phải dấu hiệu duy nhất để nhận diện tài sản. Tài sản có thể thuộc chế độ cấm lưu thông hoặc hạn chế lưu thông nhưng vẫn được xem xét trong hệ thống phân loại tài sản và chịu cơ chế quản lý đặc biệt. Ví dụ được tài liệu đề cập là ma túy: không được phép giao dịch dân sự nhưng không vì thế được giải thích đơn giản là không có tính chất tài sản. Cần tách khái niệm tài sản với quyền tự do lưu thông của tài sản."
+  },
+  {
+    "ID": 69,
+    "CauHoi": "Việc đăng ký quyền sở hữu, quyền khác đối với tài sản được thực hiện công khai trong trường hợp pháp luật quy định.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 106 Bộ luật Dân sự 2015 quy định quyền sở hữu, quyền khác đối với tài sản được đăng ký trong trường hợp pháp luật quy định và việc đăng ký phải được công khai. Công khai đăng ký giúp người thứ ba kiểm tra tình trạng pháp lý, hạn chế tranh chấp và bảo vệ an toàn giao dịch. Tuy nhiên, không phải mọi tài sản đều bắt buộc đăng ký; yêu cầu đăng ký phụ thuộc từng loại tài sản và quyền theo pháp luật có liên quan."
+  },
+  {
+    "ID": 70,
+    "CauHoi": "Một tài sản có thể đồng thời được phân loại theo nhiều tiêu chí khác nhau, chẳng hạn vừa là động sản, tài sản hiện có, vật đặc định và vật không tiêu hao.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Các cách phân loại trong tài liệu dựa trên tiêu chí độc lập: khả năng di dời, thời điểm hình thành và xác lập quyền, đặc điểm nhận diện, trạng thái sau khi sử dụng, tính chia được hoặc tính đồng bộ. Vì vậy, một chiếc xe cụ thể đã thuộc sở hữu của chủ thể có thể đồng thời là động sản, tài sản hiện có, vật đặc định và vật không tiêu hao. Việc thuộc một nhóm không loại trừ nhóm khác nếu các tiêu chí đều được đáp ứng."
+  }
+]
